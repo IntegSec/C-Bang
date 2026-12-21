@@ -283,3 +283,7 @@ This project is licensed under the [Apache License 2.0](LICENSE).
 <p align="center">
   <strong>C! — Because the future of code is provably secure.</strong>
 </p>
+
+---
+
+Built and maintained by [IntegSec](https://integsec.com), an offensive cybersecurity firm.
